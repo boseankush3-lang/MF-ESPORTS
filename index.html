@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MF ESPORTS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===================== */
+
+/* GLOBAL */
+
+/* ===================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Orbitron',sans-serif;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:#000;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+}
+
+/* ===================== */
+
+/* CUSTOM BACKGROUND */
+
+/* ===================== */
+
+body::before{
+
+    content:'';
+
+    position:fixed;
+
+    inset:0;
+
+    /* PUT YOUR BACKGROUND IMAGE HERE */
+
+    background:url('your-bg-image.jpg') center/cover no-repeat;
+
+    filter:brightness(0.25);
+
+    z-index:-5;
+
+}
+
+/* OVERLAY */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(0,0,0,0.88),
+
+        rgba(82,0,128,0.45),
+
+        rgba(0,0,0,0.88)
+
+    );
+
+    z-index:-4;
+
+}
+
+/* ===================== */
+
+/* ANIMATED GLOW */
+
+/* ===================== */
+
+.glow{
+
+    position:fixed;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    z-index:-3;
+
+    animation:float 8s infinite ease-in-out;
+
+}
+
+.glow1{
+
+    width:400px;
+
+    height:400px;
+
+    background:#8c00ff44;
+
+    top:-100px;
+
+    left:-100px;
+
+}
+
+.glow2{
+
+    width:350px;
+
+    height:350px;
+
+    background:#ff00ff33;
+
+    bottom:-100px;
+
+    right:-100px;
+
+    animation-delay:2s;
+
+}
+
+.glow3{
+
+    width:250px;
+
+    height:250px;
+
+    background:#00ffff22;
+
+    top:40%;
+
+    left:50%;
+
+    animation-delay:4s;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(30px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* ===================== */
+
+/* MAIN CONTAINER */
+
+/* ===================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:100px 20px 60px;
+
+}
+
+/* ===================== */
+
+/* GLASS CARD */
+
+/* ===================== */
+
+.card{
+
+    width:100%;
+
+    max-width:760px;
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:35px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+
+    0 0 30px rgba(187,0,255,0.25),
+
+    inset 0 0 20px rgba(255,255,255,0.03);
+
+    padding:45px 28px;
+
+    animation:cardPop 1s ease;
+
+}
+
+@keyframes cardPop{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px) scale(0.9);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px) scale(1);
+
+    }
+
+}
+
+/* ===================== */
+
+/* TITLE */
+
+/* ===================== */
+
+.title{
+
+    text-align:center;
+
+    font-size:68px;
+
+    font-weight:900;
+
+    background:
+
+    linear-gradient(
+
+        to right,
+
+        #ffffff,
+
+        #bb00ff,
+
+        #ffffff
+
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:0 0 25px #bb00ff;
+
+    animation:shine 4s linear infinite;
+
+}
+
+@keyframes shine{
+
+    0%{
+
+        filter:hue-rotate(0deg);
+
+    }
+
+    100%{
+
+        filter:hue-rotate(360deg);
+
+    }
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    margin-top:18px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#dddddd;
+
+}
+
+.highlight{
+
+    color:#bb00ff;
+
+    font-weight:700;
+
+}
+
+/* ===================== */
+
+/* PRIZE BOX */
+
+/* ===================== */
+
+.prize-box{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+.box{
+
+    flex:1;
+
+    min-width:250px;
+
+    background:rgba(255,255,255,0.04);
+
+    border-radius:24px;
+
+    padding:30px;
+
+    text-align:center;
+
+    border:1px solid rgba(187,0,255,0.25);
+
+    transition:0.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.box::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:150%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,0.08),
+
+        transparent
+
+    );
+
+    top:0;
+
+    left:-150%;
+
+    transition:0.8s;
+
+}
+
+.box:hover::before{
+
+    left:100%;
+
+}
+
+.box:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 0 25px rgba(187,0,255,0.6);
+
+}
+
+.box h2{
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+}
+
+.box p{
+
+    font-size:40px;
+
+    font-weight:900;
+
+}
+
+.entry{
+
+    color:#00ff99;
+
+}
+
+.winning{
+
+    color:#ffd700;
+
+}
+
+/* ===================== */
+
+/* ATTRACTIVE LINES */
+
+/* ===================== */
+
+.lines{
+
+    margin-top:35px;
+
+    text-align:center;
+
+}
+
+.lines p{
+
+    margin:12px 0;
+
+    font-size:17px;
+
+}
+
+/* ===================== */
+
+/* BUTTON */
+
+/* ===================== */
+
+.join-btn{
+
+    display:block;
+
+    width:max-content;
+
+    margin:40px auto 0;
+
+    padding:18px 48px;
+
+    border-radius:60px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    background:
+
+    linear-gradient(
+
+        45deg,
+
+        #6a00ff,
+
+        #bb00ff
+
+    );
+
+    box-shadow:
+
+    0 0 20px rgba(187,0,255,0.4),
+
+    0 0 45px rgba(187,0,255,0.2);
+
+    transition:0.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.join-btn::before{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,0.25),
+
+        transparent
+
+    );
+
+    transition:0.7s;
+
+}
+
+.join-btn:hover::before{
+
+    left:100%;
+
+}
+
+.join-btn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+
+    0 0 30px rgba(187,0,255,0.8);
+
+}
+
+/* ===================== */
+
+/* SENSITIVITY */
+
+/* ===================== */
+
+.sensitivity-section{
+
+    margin-top:55px;
+
+    background:rgba(255,255,255,0.04);
+
+    border-radius:30px;
+
+    padding:32px;
+
+    border:1px solid rgba(187,0,255,0.2);
+
+    box-shadow:
+
+    0 0 25px rgba(187,0,255,0.15);
+
+}
+
+.sens-title{
+
+    text-align:center;
+
+    font-size:32px;
+
+    margin-bottom:28px;
+
+    color:#bb00ff;
+
+    text-shadow:0 0 15px #bb00ff;
+
+}
+
+.sens-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.sens-input{
+
+    padding:17px;
+
+    border-radius:18px;
+
+    border:none;
+
+    outline:none;
+
+    background:rgba(0,0,0,0.6);
+
+    color:white;
+
+    border:1px solid rgba(187,0,255,0.25);
+
+    font-size:16px;
+
+}
+
+.generate-btn{
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+
+        45deg,
+
+        #6a00ff,
+
+        #bb00ff
+
+    );
+
+    transition:0.4s;
+
+    box-shadow:
+
+    0 0 20px rgba(187,0,255,0.4);
+
+}
+
+.generate-btn:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:
+
+    0 0 35px rgba(187,0,255,0.9);
+
+}
+
+.result-box{
+
+    margin-top:28px;
+
+    padding:28px;
+
+    border-radius:24px;
+
+    background:rgba(0,0,0,0.55);
+
+    display:none;
+
+    animation:fade 0.5s ease;
+
+}
+
+.result-box h3{
+
+    margin-bottom:16px;
+
+    color:#bb00ff;
+
+}
+
+.result-box p{
+
+    margin:12px 0;
+
+    font-size:17px;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* ===================== */
+
+/* FOOTER */
+
+/* ===================== */
+
+.footer{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    color:#aaaaaa;
+
+}
+
+/* ===================== */
+
+/* MOBILE */
+
+/* ===================== */
+
+@media(max-width:700px){
+
+    .title{
+
+        font-size:42px;
+
+    }
+
+    .subtitle{
+
+        font-size:16px;
+
+    }
+
+    .card{
+
+        padding:32px 20px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="glow glow1"></div>
+
+<div class="glow glow2"></div>
+
+<div class="glow glow3"></div>
+
+<div class="container">
+
+<div class="card">
+
+<h1 class="title">MF ESPORTS</h1>
+
+<p class="subtitle">
+
+🔥 India's Fast Growing Free Fire Community 🔥
+
+<br><br>
+
+<span class="highlight">
+
+Play • Compete • Win Real Cash • Become Champion
+
+</span>
+
+</p>
+
+<!-- PRIZE BOX -->
+
+<div class="prize-box">
+
+<div class="box">
+
+<h2>🎮 ENTRY FEE</h2>
+
+<p class="entry">₹10</p>
+
+</div>
+
+<div class="box">
+
+<h2>🏆 WINNING PRIZE</h2>
+
+<p class="winning">₹80</p>
+
+</div>
+
+</div>
+
+<!-- ATTRACTIVE LINES -->
+
+<div class="lines">
+
+<p>⚡ Real Players • Real Competition • Real Glory</p>
+
+<p>💥 Every Match Is Your Chance To Become Legend</p>
+
+<p>🔥 Limited Slots Available — Join Fast</p>
+
+</div>
+
+<!-- JOIN BUTTON -->
+
+<a href="https://chat.whatsapp.com/C5d92UqpPkE8dyvmD004VK?mode=gi_t"
+
+target="_blank"
+
+class="join-btn">
+
+JOIN WHATSAPP GROUP
+
+</a>
+
+<!-- SENSITIVITY GENERATOR -->
+
+<div class="sensitivity-section">
+
+<h2 class="sens-title">🎯 SENSITIVITY GENERATOR</h2>
+
+<div class="sens-box">
+
+<select id="device" class="sens-input">
+
+<option value="">Select Device</option>
+
+<option>Samsung</option>
+
+<option>Redmi</option>
+
+<option>Realme</option>
+
+<option>Vivo</option>
+
+<option>OnePlus</option>
+
+<option>iPhone</option>
+
+</select>
+
+<select id="ram" class="sens-input">
+
+<option value="">Select RAM</option>
+
+<option>2 GB</option>
+
+<option>3 GB</option>
+
+<option>4 GB</option>
+
+<option>6 GB</option>
+
+<option>8 GB</option>
+
+<option>12 GB</option>
+
+</select>
+
+<button class="generate-btn" onclick="generateSensitivity()">
+
+GENERATE SENSITIVITY
+
+</button>
+
+</div>
+
+<div id="result" class="result-box"></div>
+
+</div>
+
+<div class="footer">
+
+© 2026 MF ESPORTS • All Rights Reserved
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function generateSensitivity(){
+
+    let device = document.getElementById("device").value;
+
+    let ram = document.getElementById("ram").value;
+
+    if(device === "" || ram === ""){
+
+        alert("Please select device and RAM");
+
+        return;
+
+    }
+
+    let general = Math.floor(Math.random() * 10) + 90;
+
+    let redDot = Math.floor(Math.random() * 10) + 85;
+
+    let scope2x = Math.floor(Math.random() * 10) + 80;
+
+    let scope4x = Math.floor(Math.random() * 10) + 70;
+
+    let sniper = Math.floor(Math.random() * 10) + 50;
+
+    let freelook = Math.floor(Math.random() * 10) + 75;
+
+    let result = `
+
+        <h3>🔥 Recommended Sensitivity</h3>
+
+        <p>📱 Device: <b>${device}</b></p>
+
+        <p>💾 RAM: <b>${ram}</b></p>
+
+        <hr style="margin:15px 0; border-color:#444;">
+
+        <p>🎯 General: <b>${general}</b></p>
+
+        <p>🔴 Red Dot: <b>${redDot}</b></p>
+
+        <p>🔭 2X Scope: <b>${scope2x}</b></p>
+
+        <p>🎯 4X Scope: <b>${scope4x}</b></p>
+
+        <p>💥 Sniper Scope: <b>${sniper}</b></p>
+
+        <p>👀 Free Look: <b>${freelook}</b></p>
+
+    `;
+
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("result").innerHTML = result;
+
+}
+
+</script>
+
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
